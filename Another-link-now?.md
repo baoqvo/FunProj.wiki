@@ -1,1 +1,1 @@
-Here is another image:![Can we see it now?](http://www.ict.swin.edu.au/personal/bvo/Bao-portray.jpg)
+Here is another image:![Can we see it now?]
