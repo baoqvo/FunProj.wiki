@@ -1,1 +1,0 @@
-The footer is to add additional explanation to this.
